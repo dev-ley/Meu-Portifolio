@@ -76,13 +76,4 @@ export const projects: Project[] = [
         link: 'https://workout-app-react-l3t9.vercel.app/',
         code: 'https://github.com/dev-ley/workout-app-react',
     },
-    {
-        title: 'Aulas de Inglês',
-        description:
-            'Site moderno e responsivo desenvolvido para apresentar serviços de aulas de inglês, com uma interface simples e acessível.',
-        tech: ['Next.js', 'React', 'Redux'],
-        image: '/images/projects/cursoingles.png',
-        link: 'https://teacherjulie.netlify.app/',
-        code: 'https://github.com/dev-ley/Portifolio-Juliana-Rodrigues',
-    },
 ];
